@@ -4,6 +4,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Kalm Real Estate — Trusted property sales, rentals, and valuations across the Vaal region, South Africa.">
+    <meta property="og:title" content="Kalm Real Estate">
+    <meta property="og:type" content="website">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2317191f'/%3E%3Ctext x='32' y='44' font-size='32' text-anchor='middle' fill='%23c29d59' font-family='serif'%3EK%3C/text%3E%3C/svg%3E">
     <title>Sell With Us | Kalm Real Estate</title>
 
     <!-- Fonts -->
@@ -14,7 +18,7 @@
         rel="stylesheet">
 
     <!-- Icons -->
-    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/variables.css">
@@ -37,7 +41,7 @@
     </header>
 
     <!-- Navigation Overlay (Mobile) -->
-    <div id="nav-overlay" class="nav-overlay">
+    <div id="nav-overlay" class="nav-overlay" role="dialog" aria-modal="true" aria-label="Site navigation">
         <button id="close-menu-btn" class="close-btn" aria-label="Close Menu"><i data-lucide="x"></i></button>
         <nav class="mobile-nav-links">
             <a href="properties.html">Find Property</a>
@@ -63,7 +67,7 @@
 
     <!-- Content -->
     <section class="container" style="padding: 6rem 2rem;">
-        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;">
+        <div class="split-grid">
             <div>
                 <h2>Why Sell with Kalm?</h2>
                 <p>We understand that selling your home is a significant decision. Our approach combines market data,
@@ -89,13 +93,13 @@
                 <h3 style="margin-bottom: 1.5rem; font-family: var(--font-heading); font-size: 1.5rem;">Request a Call
                     Back</h3>
                 <form style="display: flex; flex-direction: column; gap: 1rem;">
-                    <input type="text" placeholder="Your Name"
+                    <input type="text" name="name" placeholder="Your Name" required
                         style="width: 100%; padding: 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); outline: none;">
-                    <input type="tel" placeholder="Phone Number"
+                    <input type="tel" name="phone" placeholder="Phone Number (e.g. +27 82 000 0000)" required
                         style="width: 100%; padding: 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); outline: none;">
-                    <input type="text" placeholder="Property Address"
+                    <input type="text" name="address" placeholder="Property Address" required
                         style="width: 100%; padding: 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); outline: none;">
-                    <button type="submit" class="btn primary-btn" style="width: 100%;">Submit Request</button>
+                    <label class="popia-label"><input type="checkbox" name="popia_consent" required><span>I consent to Kalm Real Estate processing my contact details under POPIA.</span></label><button type="submit" class="btn primary-btn" style="width: 100%;">Submit Request</button>
                 </form>
             </div>
         </div>
@@ -114,23 +118,20 @@
                 <div class="footer-col">
                     <h4>Company</h4>
                     <a href="about.html">About Us</a>
-                    <a href="#">Careers</a>
+                    <a href="contact.html?topic=careers">Careers</a>
                     <a href="contact.html">Contact</a>
                 </div>
                 <div class="footer-col newsletter">
                     <h4>Stay Updated</h4>
-                    <form class="newsletter-form">
-                        <input type="email" placeholder="Your email address">
-                        <button type="submit"><i data-lucide="arrow-right"></i></button>
-                    </form>
+                    <form class="newsletter-form" data-lead-form="newsletter" novalidate><input type="text" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true"><input type="email" name="email" placeholder="Your email address" aria-label="Email address" required><button type="submit" aria-label="Subscribe to newsletter"><i data-lucide="arrow-right" aria-hidden="true"></i></button></form>
                 </div>
             </div>
             <div class="footer-bottom">
-                <p>&copy; 2025 Kalm Real Estate. All rights reserved.</p>
+                <p>&copy; 2026 Kalm Real Estate. All rights reserved.</p>
                 <div class="social-links">
-                    <a href="#"><i data-lucide="facebook"></i></a>
-                    <a href="#"><i data-lucide="instagram"></i></a>
-                    <a href="#"><i data-lucide="linkedin"></i></a>
+                    <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i data-lucide="facebook" aria-hidden="true"></i></a>
+                    <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i data-lucide="instagram" aria-hidden="true"></i></a>
+                    <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i data-lucide="linkedin" aria-hidden="true"></i></a>
                 </div>
             </div>
             <div class="footer-brand disable-select">KALM REAL ESTATE</div>
