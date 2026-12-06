@@ -1,0 +1,13 @@
+{
+  "name": "kalm-real-estate-agents",
+  "version": "2.0.0",
+  "description": "Kalm Real Estate — Responsive Vaal region real estate showcase with dynamic property listings, POPIA-compliant lead forms, SEO, and automated tests.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "lint": "node --check js/main.js && node --check tests/site.test.mjs",
+    "test": "node --test tests/site.test.mjs",
+    "serve": "npx --yes serve ."
+  },
+  "license": "MIT"
+}
